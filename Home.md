@@ -1,0 +1,1 @@
+Take a look at the [documentation](https://github.com/bitboxde/minifier/tree/master/docs)
